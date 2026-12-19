@@ -215,6 +215,7 @@ export async function build({ outDir = "dist" } = {}) {
   fs.writeFileSync(path.join(out, "404.html"), notFound);
 
   copyDir(path.join(root, "assets"), path.join(out, "assets"));
+  fs.copyFileSync(path.join(root, "assets/img/favicon.ico"), path.join(out, "favicon.ico"));
   fs.writeFileSync(path.join(out, "sitemap.xml"), sitemap());
   fs.writeFileSync(
     path.join(out, "robots.txt"),

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE}}</title>
+  <meta name="description" content="{{DESCRIPTION}}">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="{{CANONICAL}}">
+  <meta name="theme-color" content="#07131f">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="G.P Pty Ltd">
+  <meta property="og:title" content="{{TITLE}}">
+  <meta property="og:description" content="{{DESCRIPTION}}">
+  <meta property="og:url" content="{{CANONICAL}}">
+  <meta property="og:image" content="https://gp.dhanuksoftwares.com/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="G.P Pty Ltd — Water. Power. Steel.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Spectral:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/site.css?v={{ASSETV}}">
+  {{JSONLD}}
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header">
+    <div class="util">
+      <div class="wrap util-inner">
+        <p class="util-place"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#pin"></use></svg>{{LOCATION}}</p>
+        <div class="util-links">
+          <a href="tel:{{PHONE_HREF}}"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#phone"></use></svg>{{PHONE}}</a>
+          <a class="util-mail" href="mailto:{{EMAIL}}"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#mail"></use></svg>{{EMAIL}}</a>
+          <a href="https://wa.me/{{WHATSAPP}}" rel="noopener"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#whatsapp"></use></svg>WhatsApp</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap masthead">
+      <a class="brand" href="/" aria-label="G.P Pty Ltd home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M20 3 34.6 11.5v17L20 37 5.4 28.5v-17L20 3Z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M13 24.5c0-4.4 7-11 7-11s7 6.6 7 11a7 7 0 0 1-14 0Z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 15.8h18M20 4.5v7" stroke="currentColor" stroke-width="1.5"/></svg></span>
+        <span class="brand-type"><strong>G.P</strong><small>Pty Ltd</small></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary">
+        {{NAV}}
+      </nav>
+
+      <div class="masthead-actions">
+        <a class="btn btn-primary btn-sm header-cta" href="/quote/">Get a quote <span class="arrow" aria-hidden="true">↗</span></a>
+        <button class="menu-button" type="button" popovertarget="site-menu" aria-controls="site-menu">
+          <span class="menu-lines" aria-hidden="true"></span>Menu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  {{NAV_MOBILE}}
+
+  <main id="main">
+{{CONTENT}}
+  </main>
+
+{{FOOTER}}
+
+  <script src="/assets/js/site.js?v={{ASSETV}}" defer></script>
+</body>
+</html>

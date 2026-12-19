@@ -296,7 +296,7 @@ ul, ol { padding: 0; list-style: none; }
 /* ---------- buttons ---------- */
 .btn {
   --btn-bg: var(--coral);
-  --btn-fg: #fff;
+  --btn-fg: var(--ink);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -665,6 +665,21 @@ ul, ol { padding: 0; list-style: none; }
 .hero-panel.is-paused .live-dot { animation-play-state: paused; }
 .hero-panel.is-outage [id="p-grid"],
 .hero-panel.is-outage .flow-dot.grid { opacity: 0.18; }
+
+.scene-legend {
+  display: none;
+  gap: 14px;
+  padding: 10px 4px 0;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.scene-legend li { display: inline-flex; align-items: center; gap: 6px; }
+.scene-legend i { width: 7px; height: 7px; border-radius: 50%; background: var(--coral); }
+.scene-legend .dot-storage { background: var(--water); }
+.scene-legend .dot-water { background: var(--sand); }
+.scene-legend .dot-grid { background: var(--steel); }
 
 .hero-controls {
   position: relative;
@@ -1359,6 +1374,8 @@ html.io-reveal .reveal.in { opacity: 1; transform: none; }
   .footer-bottom { flex-direction: column; }
   .demo-note { text-align: left; }
   .hero-controls { grid-template-columns: 1fr; }
+  .scene-legend { display: flex; }
+  .hero-scene .device-label { display: none; }
   .scenario-buttons { justify-content: flex-start; }
   .scenario-buttons button { flex: 0 1 auto; padding-inline: 12px; }
   .nav-list { display: none; }

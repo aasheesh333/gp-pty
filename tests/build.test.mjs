@@ -105,7 +105,7 @@ test("sitemap lists exactly the 12 canonical pages", () => {
 test("css defines the visual system and reduced-motion fallback", () => {
   const css = fs.readFileSync(path.join(OUT, "assets/css/site.css"), "utf8");
   assert.match(css, /--ink:/);
-  assert.match(css, /--coral:/);
+  assert.match(css, /--blue:/);
   assert.match(css, /@media \(prefers-reduced-motion: reduce\)/);
   assert.match(css, /\.reveal/);
 });

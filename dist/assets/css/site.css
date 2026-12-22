@@ -969,6 +969,14 @@ input[type="range"]:focus-visible { outline: 2px solid var(--blue); outline-offs
 }
 
 /* ---------- split ---------- */
+.split > *,
+.grid-2 > *,
+.grid-3 > *,
+.grid-4 > *,
+.project-grid > *,
+.sector-grid > *,
+.contact-grid > * { min-width: 0; }
+
 .split {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -1302,6 +1310,55 @@ input[type="range"]:focus-visible { outline: 2px solid var(--blue); outline-offs
   box-shadow: var(--shadow);
 }
 
+/* ---------- workshop gallery ---------- */
+.gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.gallery figure {
+  margin: 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+.gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.5s var(--ease);
+}
+.gallery figure:hover img { transform: scale(1.04); }
+.gallery figcaption { padding: 12px 15px; font-size: 12.5px; font-weight: 600; color: var(--ink-2); }
+.gallery--wide img { aspect-ratio: 4 / 3; object-fit: contain; background: #fff; }
+
+/* ---------- price table ---------- */
+.price-table-wrap {
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+.price-table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 420px; }
+.price-table th,
+.price-table td { padding: 12px 16px; text-align: left; border-bottom: 1px solid var(--line); }
+.price-table tr:last-child td { border-bottom: 0; }
+.price-table th {
+  background: var(--surface-2);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.price-table td:last-child,
+.price-table th:last-child { text-align: right; white-space: nowrap; font-weight: 700; color: var(--blue); }
+.price-table caption { text-align: left; padding: 14px 16px 0; font-size: 12px; color: var(--muted); }
+
 /* ---------- footer ---------- */
 .site-footer {
   border-top: 1px solid var(--line);
@@ -1417,7 +1474,7 @@ html.io-reveal .reveal.in { opacity: 1; transform: none; }
   .hero { padding-top: 34px; }
   .display { font-size: clamp(2.4rem, 11.5vw, 3.8rem); }
   .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .grid-2, .grid-3, .grid-4, .project-grid, .sector-grid, .contact-grid { grid-template-columns: 1fr; }
+  .grid-2, .grid-3, .grid-4, .project-grid, .sector-grid, .contact-grid, .gallery { grid-template-columns: 1fr; }
   .form-row { grid-template-columns: 1fr; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .footer-brand { grid-column: 1 / -1; }
@@ -1437,6 +1494,8 @@ html.io-reveal .reveal.in { opacity: 1; transform: none; }
   .output-bars { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
   .footer-grid { grid-template-columns: 1fr; }
   .stat { padding: 20px 16px; }
+  .price-table { min-width: 0; font-size: 13px; }
+  .price-table th, .price-table td { padding: 10px 12px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

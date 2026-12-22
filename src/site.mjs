@@ -11,7 +11,7 @@ export const site = {
   tagline: "Water. Power. Steel.",
   description:
     "G.P Pty Ltd delivers water surveys, boreholes, solar and battery systems, power plants, and welding and steel fabrication across Botswana.",
-  assetVersion: "20261221",
+  assetVersion: "20261224",
 };
 
 export const nav = [
@@ -92,7 +92,7 @@ export const pages = [
     label: "Welding",
     title: "Welding & Steel Fabrication in Botswana | G.P Pty Ltd",
     description:
-      "Structural steel, gates and fences, water tanks and stands, custom fabrication and on-site repairs — measured, welded and finished properly.",
+      "Structural steel, gates and fences, water tanks and stands, built-in braais, flues and cowls, custom fabrication and on-site repairs — measured, welded and finished properly.",
   },
   {
     key: "projects",

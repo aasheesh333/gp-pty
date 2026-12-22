@@ -11,7 +11,7 @@ export const site = {
   tagline: "Water. Power. Steel.",
   description:
     "G.P Pty Ltd delivers water surveys, boreholes, solar and battery systems, power plants, and welding and steel fabrication across Botswana.",
-  assetVersion: "20261225",
+  assetVersion: "20261226",
 };
 
 export const nav = [

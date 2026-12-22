@@ -16,142 +16,20 @@
       </ul>
     </div>
 
-    <div class="hero-panel" data-hero>
-      <div class="hero-toolbar">
-        <span class="live-tag"><span class="live-dot" aria-hidden="true"></span>Live system model</span>
-        <button class="pause-btn" type="button" data-pause aria-pressed="false">Pause animation</button>
-      </div>
-
+    <div class="hero-panel hero-photo">
       <div class="hero-scene">
-        <svg viewBox="0 0 720 500" role="img" aria-labelledby="scene-title scene-desc" data-scene>
-          <title id="scene-title">How a G.P system works</title>
-          <desc id="scene-desc">Solar panels charge a battery. The battery and the grid run a borehole pump that fills a tank. A steel workshop frame stands beside the water point.</desc>
-          <defs>
-            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="#eaf4ff"/><stop offset="0.65" stop-color="#f7fbff"/><stop offset="1" stop-color="#e8f3ff"/>
-            </linearGradient>
-            <radialGradient id="sunGlow" cx="0.5" cy="0.5" r="0.5">
-              <stop offset="0" stop-color="#fbbf24" stop-opacity="0.55"/><stop offset="0.55" stop-color="#fbbf24" stop-opacity="0.2"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/>
-            </radialGradient>
-            <linearGradient id="waterGrad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="#12d3c0" stop-opacity="0.55"/><stop offset="1" stop-color="#12d3c0" stop-opacity="0.3"/>
-            </linearGradient>
-            <clipPath id="tankClip"><rect x="567" y="230" width="66" height="62" rx="3"/></clipPath>
-          </defs>
-
-          <rect width="720" height="500" fill="url(#sky)"/>
-          <g class="scene-grid">
-            <line x1="0" y1="100" x2="720" y2="100"/><line x1="0" y1="180" x2="720" y2="180"/>
-            <line x1="0" y1="260" x2="720" y2="260"/><line x1="0" y1="340" x2="720" y2="340"/>
-            <line x1="120" y1="0" x2="120" y2="500"/><line x1="240" y1="0" x2="240" y2="500"/>
-            <line x1="360" y1="0" x2="360" y2="500"/><line x1="480" y1="0" x2="480" y2="500"/>
-            <line x1="600" y1="0" x2="600" y2="500"/>
-          </g>
-
-          <!-- sky -->
-          <g class="sun scene-sun" data-sun transform="translate(408 101)">
-            <circle r="38" fill="url(#sunGlow)"/>
-            <g class="sun-rays">
-              <line x1="0" y1="-27" x2="0" y2="-36"/><line x1="0" y1="27" x2="0" y2="36"/>
-              <line x1="-27" y1="0" x2="-36" y2="0"/><line x1="27" y1="0" x2="36" y2="0"/>
-              <line x1="-19" y1="-19" x2="-25" y2="-25"/><line x1="19" y1="-19" x2="25" y2="-25"/>
-              <line x1="-19" y1="19" x2="-25" y2="25"/><line x1="19" y1="19" x2="25" y2="25"/>
-            </g>
-            <circle r="17" class="sun-core"/>
-          </g>
-          <g class="moon">
-            <circle cx="560" cy="74" r="18" class="moon-core"/>
-            <path d="M572 68a18 18 0 1 1-14 28 14 14 0 0 0 14-28Z" fill="#eaf4ff"/>
-          </g>
-
-          <!-- steel frame / workshop -->
-          <g class="steel">
-            <path d="M632 392V300h72v92"/>
-            <path d="M632 300 668 284 704 300"/>
-            <path d="M632 320h72M650 300v92M668 300v92M686 300v92"/>
-            <path d="M632 352h72M640 300l10 24 10-24 10 24 10-24 10 24" class="thin"/>
-          </g>
-          <text x="640" y="428" class="device-label">Workshop</text>
-
-          <!-- solar array -->
-          <g>
-            <path d="M76 338 224 306 248 360 100 394Z" fill="#dbeafe" stroke="#0b64f4" stroke-width="1.4"/>
-            <path d="M119 328 137 380M162 319 180 371M205 310 223 362M76 338 100 394M224 306 248 360M81 356 229 324M88 374 236 342" fill="none" stroke="#0b64f4" stroke-opacity="0.5" stroke-width="1"/>
-            <path d="M110 394v20M238 360v20M79 366v16M230 340v16" fill="none" stroke="rgba(100,116,139,.35)" stroke-width="1.2"/>
-            <text x="70" y="428" class="device-label">Solar array</text>
-          </g>
-
-          <!-- inverter + battery -->
-          <g>
-            <rect x="300" y="288" width="64" height="50" rx="6" class="device"/>
-            <path d="M314 304h10l-3 7h9l-12 14 3-10h-8l1-11Z" fill="#0b64f4" stroke="none"/>
-            <text x="296" y="356" class="device-label">Inverter</text>
-            <rect x="300" y="368" width="70" height="30" rx="4" class="battery-body"/>
-            <rect x="304" y="371" width="62" height="24" rx="2" class="battery-level" data-battery/>
-            <path d="M370 375h4v16h-4" class="battery-body"/>
-            <text x="296" y="416" class="device-label">Battery</text>
-          </g>
-
-          <!-- borehole + tank -->
-          <g>
-            <path d="M600 230v-14M600 230h-66M567 230v62M633 230v62" class="tank-body" fill="none"/>
-            <rect x="567" y="230" width="66" height="62" rx="3" class="tank-body"/>
-            <g clip-path="url(#tankClip)"><rect x="567" y="248" width="66" height="44" fill="url(#waterGrad)" data-tank data-tank-top="230" data-tank-h="62"/></g>
-            <path d="M567 242c0 2 15 4 33 4s33-2 33-4" class="tank-body" fill="none"/>
-            <text x="552" y="346" class="device-label">Storage tank</text>
-            <rect x="527" y="352" width="58" height="42" rx="3" class="device"/>
-            <path d="M543 372h26M543 380h18" class="panel-line"/>
-            <path d="M556 394v12M556 352V304h44" class="tank-body" fill="none"/>
-            <text x="510" y="428" class="device-label">Borehole pump</text>
-          </g>
-
-          <!-- grid pylon -->
-          <g class="steel thin">
-            <path d="M656 196 668 116 680 196M661 196v14M675 196v14"/>
-            <path d="M662 160h12M660 140h16M658 120h20"/>
-            <path d="M668 116 650 132M668 116l18 16"/>
-          </g>
-          <text x="636" y="228" class="device-label">Grid</text>
-
-          <!-- flows -->
-          <path id="p-energy" d="M236 350c32 2 38-22 64-30" class="flow-line energy"/>
-          <path id="p-battery" d="M334 338v30" class="flow-line energy"/>
-          <path id="p-water" d="M372 382c62 0 76-84 156-100" class="flow-line water"/>
-          <path id="p-grid" d="M656 200c-10 52-148 44-292 78" class="flow-line"/>
-          <circle r="3.2" class="flow-dot"><animateMotion dur="4.6s" repeatCount="indefinite"><mpath href="#p-energy"/></animateMotion></circle>
-          <circle r="3.2" class="flow-dot"><animateMotion dur="4.6s" begin="-2.3s" repeatCount="indefinite"><mpath href="#p-energy"/></animateMotion></circle>
-          <circle r="3" class="flow-dot water"><animateMotion dur="5.4s" repeatCount="indefinite"><mpath href="#p-water"/></animateMotion></circle>
-          <circle r="2.6" class="flow-dot grid"><animateMotion dur="6.2s" repeatCount="indefinite"><mpath href="#p-grid"/></animateMotion></circle>
-
-          <line x1="24" y1="404" x2="696" y2="404" class="scene-ground"/>
-        </svg>
-        <span class="scene-caption">Illustrative live model</span>
+        <img src="/assets/img/scenes/hero-system.jpg" alt="Solar-powered borehole water system with a raised steel water tank, solar array and steel workshop on a Botswana farm" width="1440" height="1000" fetchpriority="high" decoding="async">
+        <div class="hero-photo-meta">
+          <span class="hero-photo-caption">Solar · Storage · Water · Steel</span>
+          <span class="hero-photo-badge">Representative site · Botswana</span>
+        </div>
       </div>
-      <ul class="scene-legend" aria-hidden="true">
+      <ul class="scene-legend" aria-label="What is on site">
         <li><i class="dot-solar"></i>Solar</li>
         <li><i class="dot-storage"></i>Storage</li>
         <li><i class="dot-water"></i>Water</li>
-        <li><i class="dot-grid"></i>Grid</li>
+        <li><i class="dot-steel"></i>Steel</li>
       </ul>
-
-      <div class="hero-controls">
-        <div class="time-control">
-          <label for="daytime">Time of day <output id="clock">13:00</output></label>
-          <input id="daytime" type="range" min="0" max="24" step="0.25" value="13" aria-label="Time of day">
-        </div>
-        <div class="scenario-buttons" role="group" aria-label="Scenario">
-          <button type="button" data-scenario="day" aria-pressed="true">Day</button>
-          <button type="button" data-scenario="night" aria-pressed="false">Night</button>
-          <button type="button" data-scenario="outage" aria-pressed="false">Grid outage</button>
-        </div>
-      </div>
-
-      <div class="output-bars">
-        <div class="bar"><b>Solar <span data-out-solar>6.1 kW</span></b><div class="bar-track"><span data-bar-solar style="--v:90"></span></div></div>
-        <div class="bar"><b>Battery <span data-out-battery>94%</span></b><div class="bar-track"><span data-bar-battery style="--v:94"></span></div></div>
-        <div class="bar"><b>Grid <span data-out-grid>0.0 kW</span></b><div class="bar-track"><span data-bar-grid style="--v:0"></span></div></div>
-        <div class="bar"><b>Water <span data-out-water>42 L/min</span></b><div class="bar-track"><span data-bar-water style="--v:100"></span></div></div>
-      </div>
     </div>
   </div>
 </section>
@@ -226,18 +104,7 @@
       <a class="btn btn-dark" href="/how-we-work/">See how we work <span class="arrow" aria-hidden="true">↗</span></a>
     </div>
     <div class="plate reveal" style="--i:1">
-      <svg viewBox="0 0 500 400" aria-hidden="true">
-        <g fill="none" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1.4">
-          <path d="M50 80h400M50 140h400M50 200h400M50 260h400"/>
-          <path d="M250 60v220" stroke-dasharray="4 8"/>
-          <path d="M210 60h80l24 40h-128Z" fill="#fde68a" fill-opacity="0.12"/>
-          <path d="M250 100v180" stroke="#99f6e4" stroke-width="2"/>
-          <path d="M230 280h40l-20 34Z" fill="#99f6e4" fill-opacity="0.25"/>
-          <path d="M90 280c40-20 70 20 110 0s70 20 110 0 70 20 110 0" stroke="#99f6e4" stroke-opacity="0.7"/>
-          <path d="M90 310c40-20 70 20 110 0s70 20 110 0 70 20 110 0" stroke="#99f6e4" stroke-opacity="0.35"/>
-          <circle cx="250" cy="150" r="4" fill="#fde68a" stroke="none"/>
-        </g>
-      </svg>
+      <img src="/assets/img/scenes/water-drilling.jpg" alt="Truck-mounted borehole drilling rig boring a water well in rural Botswana" loading="lazy" decoding="async" width="1200" height="960">
       <span class="plate-label">Survey → siting → pump → tank → power</span>
     </div>
   </div>
@@ -359,5 +226,3 @@
     </div>
   </div>
 </section>
-
-<script src="/assets/js/hero.js?v={{ASSETV}}" defer></script>

@@ -114,7 +114,8 @@ function jsonLd(page) {
         description: site.description,
         address: {
           "@type": "PostalAddress",
-          addressLocality: "Gaborone",
+          addressLocality: "Palapye & Lerala",
+          addressRegion: "Central District",
           addressCountry: "BW",
         },
         areaServed: "Botswana",

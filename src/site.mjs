@@ -5,13 +5,13 @@ export const site = {
   phone: "+267 72 870 427",
   phoneHref: "+26772870427",
   whatsapp: "26772870427",
-  email: "hello@gppty.co.bw",
-  location: "Gaborone, Botswana",
+  email: "phuthegogabatshwane1@gmail.com",
+  location: "Palapye & Lerala, Botswana",
   hours: "Mon–Fri, 07:30–17:30 · Sat, 08:00–13:00",
   tagline: "Water. Power. Steel.",
   description:
     "G.P Pty Ltd delivers water surveys, boreholes, solar and battery systems, power plants, and welding and steel fabrication across Botswana.",
-  assetVersion: "20261224",
+  assetVersion: "20261225",
 };
 
 export const nav = [
@@ -132,7 +132,7 @@ export const pages = [
     label: "Contact",
     title: "Contact G.P Pty Ltd | Botswana",
     description:
-      "Call or WhatsApp +267 72 870 427, email hello@gppty.co.bw, or send a site enquiry. Serving Gaborone and projects across Botswana.",
+      "Call or WhatsApp +267 72 870 427, email phuthegogabatshwane1@gmail.com, or send a site enquiry. Based in Palapye and Lerala, serving projects across Botswana.",
   },
   {
     key: "quote",
